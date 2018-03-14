@@ -15,10 +15,10 @@ public:
 
 | types passed by value         | types passed by reference         |
 | ----------------------------- | --------------------------------- |
-| `int`                | `const T& // any complex type`      |
-| `double`                    |   |
-| `bool`            |                                |
-| `(char, float, ... )`           |                                   |
-| `std::string`            | |
+| `int` | `const T& // any complex type` |
+| `double` | |
+| `bool` | |
+| `std::string` | |
+| `(char, float, ... )` | |
 
 > _Note: **shared pointers** are set aside for now._
