@@ -11,11 +11,12 @@ public:
 - inherit from interfaces only
 - re-use already available logic by encapsulation
 
-### Passing parameters
+### Arguments
 
 | types passed by value         | types passed by reference         |
 | ----------------------------- | --------------------------------- |
-| `int lineCount`                       | `const std::string& caption`      |
-| `double x`                    | `const T& t // complex types`     |
-| `bool isValidated`            ||
-| `(char, float)`               ||
+| `int lineCount`               | `const std::string& caption`      |
+| `double x`                    | `const T& t // any complex type`  |
+| `bool isValidated`            |                                   |
+| `(char, float, ...            |                                   |
+| // primitive types            |                                   |
