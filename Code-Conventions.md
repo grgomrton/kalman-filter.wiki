@@ -7,3 +7,15 @@ public:
   virtual ~IMakeSomething() = default; // end with a virtual destructor which defaults to the default destructor
 }
 ```
+## Single responsibility
+- inherit from interfaces only
+- re-use already available logic by encapsulation
+
+### Passing parameters
+
+| types passed by value         | types passed by reference         |
+| ----------------------------- | --------------------------------- |
+| `int lineCount`                       | `const std::string& caption`      |
+| `double x`                    | `const T& t // complex types`     |
+| `bool isValidated`            ||
+| `(char, float)`               ||
